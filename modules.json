@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2129,7 +2129,7 @@
           "ru": "Сегодняшние цифры с прилавка"
         },
         "metin": {
-          "tr": "Kurgusal demo verileri; canlı sayaç örnektir.",
+          "tr": "; canlı sayaç örnektir.",
           "en": "Fictional demo figures; the live counter is an example.",
           "ar": "بيانات تجريبية افتراضية؛ العداد الحي مثال.",
           "de": "Fiktive Demo-Daten; der Live-Zähler ist ein Beispiel.",
@@ -2162,7 +2162,7 @@
           "ru": "Что сегодня на доске?"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2728,7 +2728,7 @@
           "ru": "Команда, которая вас встречает"
         },
         "description": {
-          "tr": "Kurgusal demo profiller.",
+          "tr": ".",
           "en": "Fictional demo profiles.",
           "ar": "ملفات تجريبية افتراضية.",
           "de": "Fiktive Demo-Profile.",
@@ -2893,7 +2893,7 @@
           "ru": "Заметки из блокнота на стойке"
         },
         "metin": {
-          "tr": "Kurgusal demo notları; adlar örnektir.",
+          "tr": "; adlar örnektir.",
           "en": "Fictional demo notes; names are examples.",
           "ar": "ملاحظات تجريبية افتراضية؛ الأسماء أمثلة.",
           "de": "Fiktive Demo-Hinweise; Namen sind Beispiele.",
@@ -2927,7 +2927,7 @@
           "ru": "Что говорят наши клиенты?"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية.",
           "de": "Fiktive Demo-Bewertungen.",
@@ -3134,7 +3134,7 @@
           "ru": "Что сегодня на доске?"
         },
         "description": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3558,7 +3558,7 @@
           "ru": "Telve Kahve Evi"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -4627,7 +4627,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Telve Kahve Evi: Gaziantep'te üç şubeli kurgusal demo kahve evi; menü ve fiyatlar örnektir.",
+          "tr": "Telve Kahve Evi: Gaziantep'te üç şubeli; menü ve fiyatlar örnektir.",
           "en": "Telve Coffee House: a fictional demo coffee house with three branches in Gaziantep; menu and prices are examples.",
           "ar": "بيت تلفه للقهوة: بيت قهوة تجريبي افتراضي بثلاثة فروع في غازي عنتاب؛ القائمة والأسعار أمثلة.",
           "de": "Telve Kaffeehaus: ein fiktives Demo-Kaffeehaus mit drei Filialen in Gaziantep; Menü und Preise sind Beispiele.",
@@ -4720,7 +4720,7 @@
         },
         "nlText": {
           "tr": "Her pazartesi yeni demleme çekirdeğini e-postayla duyuruyoruz. Demo sitede veri saklanmaz.",
-          "en": "Every Monday we announce the new brewing bean by e-mail. No data is stored on this demo site.",
+          "en": "Every Monday we announce the new brewing bean by e-mail. No data is stored on this",
           "ar": "نعلن كل اثنين عن حبة التخمير الجديدة بالبريد الإلكتروني. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Jeden Montag geben wir die neue Brühbohne per E-Mail bekannt. Auf der Demo-Website werden keine Daten gespeichert.",
           "ru": "Каждый понедельник мы сообщаем по e-mail о новом зерне для заваривания. На демо-сайте данные не сохраняются."
