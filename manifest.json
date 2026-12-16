@@ -1,7 +1,7 @@
 {
   "name": "Telve Kahve Evi",
   "short_name": "Telve Kahve",
-  "description": "Telve Kahve Evi: Türk kahvesi, menengiç, demleme kahve, serpme kahvaltı ve fıstıklı tatlılar; üç şube. Demo site; içerik ve fiyatlar kurgusaldır.",
+  "description": "Telve Kahve Evi: Türk kahvesi, menengiç, demleme kahve, serpme kahvaltı ve fıstıklı tatlılar; üç şube.; içerik ve fiyatlar kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
